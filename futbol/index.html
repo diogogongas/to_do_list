@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Lista de Futebol ⚽️</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #9be15d, #00e3ae);
+    }
+
+    .card {
+      background: #ffffffee;
+      padding: 40px 50px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      backdrop-filter: blur(10px);
+      width: 100%;
+      max-width: 420px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1c3b1a;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .linha {
+      background: #fff;
+      margin: 10px 0;
+      padding: 14px 18px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1rem;
+      color: #333;
+      cursor: pointer;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .linha:hover {
+      transform: translateY(-3px);
+      background: #FDC2D0;
+    }
+
+    .eliminado {
+      background: #F75270;
+      color: #666;
+      text-decoration: line-through;
+      transform: scale(0.98);
+    }
+
+    .icon {
+      font-size: 1.2rem;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+    
+  <div class="card">
+    <h1>Lista de Futebol ⚽️</h1>
+    <ul id="futebol-list">
+      <li class="linha"><span class="icon">👟</span>Chuteiras</li>
+      <li class="linha"><span class="icon">👕</span>Camisola</li>
+      <li class="linha"><span class="icon">🦵</span>Caneleiras</li>
+      <li class="linha"><span class="icon">⚽️</span>Calções</li>
+      <li class="linha"><span class="icon">💧</span>Garrafa de Água</li>
+
+
+
+
+
+
+<li class="linha"><span class="icon"></span>Chinelos</li>
+<li class="linha"><span class="icon"></span>Shampoo</li>
+
+<li class="linha"><span class="icon"></span>Boxers</li>
+
+<li class="linha"><span class="icon"></span>Meias de Jogo</li>
+
+<li class="linha"><span class="icon"></span>Meias</li>
+
+
+<li class="linha"><span class="icon"></span>2 Equipamentos</li>
+
+
+<li class="linha"><span class="icon"></span>Toalha</li>
+
+
+
+
+
+
+
+
+    </ul>
+    <footer>Toque num item para marcar como preparado</footer>
+  </div>
+
+  <script>
+    const items = document.querySelectorAll('#futebol-list li');
+
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('eliminado');
+      });
+    });
+
+
+    
+//Seleciona os itens clicados
+var menuItem =document.querySelectorAll ('.item-menu')
+
+function selectLink (){
+    menuItem.forEach((item) =>
+    
+    item.classList.remove('ativo')
+
+    )
+    this.classList.add('ativo')
+}
+
+menuItem.forEach((item)=>
+
+item.addEventListener('click', selectLink)
+
+)
+
+//Fim dos itens clicados
+
+  </script>
+</body>
+</html>

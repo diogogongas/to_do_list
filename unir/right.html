@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre o Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cor-principal: #6E3FA8;
+      --cor-secundaria: #C92A00;
+      --cor-fundo: #f8f7fb;
+      --texto-escuro: #1A1A1D;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--cor-fundo);
+      color: var(--texto-escuro);
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--cor-principal), var(--cor-secundaria));
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      border-radius: 0 0 40px 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+ main {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.card, .card_2 {
+  flex: 1 1 45%;  /* Cada card ocupa cerca de metade da linha */
+  min-width: 200px;
+}
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.2s; }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      color: var(--cor-principal);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+.card_2 {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+
+    .card_2:nth-child(2) { animation-delay: 0.4s; }
+
+    .card_2:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .card_2 h2 {
+      color: var(--cor-principal);
+      margin-bottom: 10px;
+    }
+
+    .card_2 p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+.card_longer {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s ease forwards;
+      grid-column: 1 / -1;          /* Faz o card ocupar todas as colunas da grid */
+      max-width: 800px;             /* Define uma largura máxima */
+      margin: 0 auto; 
+    }
+
+    .card_longer:nth-child(2) { animation-delay: 2.5s; }
+
+
+    .card_longer:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .card_longer h2 {
+      color: var(--cor-principal);
+      margin-bottom: 10px;
+    }
+
+    .card_longer p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 10px;
+      color: #666;
+      font-size: 0.9rem;
+      border-top: 1px solid #e0e0e0;
+      margin-top: 50px;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Botão de ação (ex: voltar ou ver mais) */
+    .botao {
+      display: inline-block;
+      margin-top: 15px;
+      background: var(--cor-principal);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .botao:hover {
+      background: var(--cor-secundaria);
+      transform: scale(1.05);
+    }
+
+    ul li {
+  line-height: 2; /* ou por exemplo 1.6, 2 etc */
+}
+
+    @media (max-width: 768px) {
+  header {
+    padding: 50px 15px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card, .card_2 {
+    flex: 1 1 100%;
+    max-width: 90%;
+  }
+
+  .card_longer {
+    width: 90%;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 25px 10px;
+  }
+}
+
+
+
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bem-vindo á Check-List</h1>
+    <p>Lembra-te de tudo de forma fácil e prática!</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Tecnologias utilizadas 💻</h2>
+      <p>Para o desenvolvimento deste website utilizei:
+        <br><br>
+        <ul>
+          <li><b>HTML: </b>Para escrever algumas informações</li>
+          <li><b>CSS: </b>Para a estética da página</li>
+          <li><b>JS: </b>Para as funcionalidades das listas</li>
+        </ul>
+        </p>
+    </section>
+
+    <section class="card_2">
+      <h2>Temas 🎨</h2>
+ 
+      <p>Esta página tem 3 temas diferentes de listas sendo eles:</p>
+      <br>
+      <ul>
+        <li><b>Ginásio</b></li>
+        <li><b>Equipamento do Futebol</b></li>
+        <li><b>Tarefas da manhã</b></li>
+      </ul>
+    </section>
+  
+    
+      <section class="card_longer">
+      <h2>🔎 Modo de Utilização</h2>
+      <p>Para conseguires navegar entre as listas, é muito simples.
+        <br>
+        Basta te direcionares ao menu do lado esquerdo e escolheres a lista que queres abrir
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 — Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
